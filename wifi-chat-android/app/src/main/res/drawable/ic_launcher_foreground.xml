@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- WiFi icon shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,72m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,58c-6.6,0 -12,4.5 -12,10l4,0c0,-3.3 3.6,-6 8,-6s8,2.7 8,6l4,0c0,-5.5 -5.4,-10 -12,-10z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,46c-12.2,0 -22,8.3 -22,18.5l4,0c0,-8 8.1,-14.5 18,-14.5s18,6.5 18,14.5l4,0c0,-10.2 -9.8,-18.5 -22,-18.5z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34c-17.7,0 -32,12 -32,26.8l4,0c0,-12.6 12.6,-22.8 28,-22.8s28,10.2 28,22.8l4,0c0,-14.8 -14.3,-26.8 -32,-26.8z"/>
+</vector>
